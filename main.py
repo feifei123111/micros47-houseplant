@@ -14,8 +14,8 @@ owner, lands the laugh without explaining itself.
 import os
 
 SURRENDER = (
-    "I've stopped leaning toward the light; at this point I'm "
-    "just furniture that occasionally gets apologized to."
+    "I've stopped leaning toward the light; if it misses me, "
+    "it knows my corner -- I'm done doing all the work in this relationship."
 )
 CEILING = 160
 
